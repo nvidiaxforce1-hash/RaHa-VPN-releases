@@ -1,2 +1,3 @@
-# RaHa-VPN-releases
-Public downloads of Raha VPN installers (Android APK and Windows installer). Source code stays in the private RaHa-VPN repo.
+# رها (RAHA)
+فیلترشکن اندروید و ویندوز با چند موتور (اِتِر، سایفون، سینگ‌باکس، سرورلس و...) و رابط کاربری فارسی ساده.
+برای دانلود، از بخش نسخه‌ها (Releases) فایل مناسب دستگاهت رو بگیر.

@@ -1,3 +1,9 @@
+دانلود مستقیم:
+
+- [اندروید ۶۴ بیتی — نسخه ۱٫۹٫۳۹](https://github.com/nvidiaxforce1-hash/RaHa-VPN-releases/releases/latest/download/raha-vpn-arm64-v8a.apk)
+- [اندروید ۳۲ بیتی — نسخه ۱٫۹٫۳۹](https://github.com/nvidiaxforce1-hash/RaHa-VPN-releases/releases/latest/download/raha-vpn-armeabi-v7a.apk)
+- [ویندوز — نسخه ۳۵](https://github.com/nvidiaxforce1-hash/RaHa-VPN-releases/releases/latest/download/Raha-Windows-Setup.exe)
+
 # رها (RAHA)
 
 فیلترشکن رایگان برای اندروید و ویندوز، ساخته‌شده برای عبور از فیلترینگ ایران.

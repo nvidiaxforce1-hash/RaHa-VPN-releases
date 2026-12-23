@@ -1,8 +1,8 @@
 دانلود مستقیم:
 
-- [اندروید ۶۴ بیتی — نسخه ۱٫۹٫۴۱](https://github.com/nvidiaxforce1-hash/RaHa-VPN-releases/releases/latest/download/raha-vpn-arm64-v8a.apk)
-- [اندروید ۳۲ بیتی — نسخه ۱٫۹٫۴۱](https://github.com/nvidiaxforce1-hash/RaHa-VPN-releases/releases/latest/download/raha-vpn-armeabi-v7a.apk)
-- [ویندوز — نسخه ۳۸](https://github.com/nvidiaxforce1-hash/RaHa-VPN-releases/releases/latest/download/Raha-Windows-Setup.exe)
+- [اندروید ۶۴ بیتی — نسخه ۱٫۹٫۵۹](https://github.com/nvidiaxforce1-hash/RaHa-VPN-releases/releases/latest/download/raha-vpn-arm64-v8a.apk)
+- [اندروید ۳۲ بیتی — نسخه ۱٫۹٫۵۹](https://github.com/nvidiaxforce1-hash/RaHa-VPN-releases/releases/latest/download/raha-vpn-armeabi-v7a.apk)
+- [ویندوز — نسخه ۵۶](https://github.com/nvidiaxforce1-hash/RaHa-VPN-releases/releases/latest/download/Raha-Windows-Setup.exe)
 
 # رها (RAHA)
 
@@ -32,16 +32,15 @@
 
 ## چطور نصب کنم؟
 
-**اندروید:** از بخش نسخه‌ها (Releases) فایل APK مناسب گوشی‌ت رو دانلود و نصب کن. اگر گوشی برای نصب از منبع ناشناس اجازه خواست، تایید کن.
-
+**اندروید:** از بخش نسخه‌ها (Releases) فایل APK مناسب گوشیت رو دانلود و نصب کن. اگر گوشی برای نصب از منابع نامشخص اجازه خواست، تأییدش کن.
 **ویندوز:** از بخش نسخه‌ها، فایل نصب (Setup) را اجرا کن.
 
 ## چطور وصل شوم؟
 
-برنامه را باز کن، یک موتور را انتخاب کن (یا بگذار روی «خودکار») و دکمه‌ی اتصال را بزن. برای پرداخت و بانک‌های ایرانی، «ایران دایرکت» را روشن کن تا ترافیک سایت‌های ایرانی مستقیم برود و قطع نشود.
+برنامه را باز کن، یک موتور را انتخاب کن (یا بگذار روی «خودکار») و دکمه‌ی اتصال را بزن. برای پرداخت و کارهای حساس بانکی، قبل از انجامشان فیلترشکن را خاموش کن.
 
 ## برای چه کسانی است؟
 
-رها برای مردم ایران ساخته شده — برای جایی که فیلترینگ سنگین است. موتورهایش ابزارهای عمومی عبور از فیلتر هستند و در کشورهای دیگر با فیلترینگ سنگین هم ممکن است کار کنند، ولی تنظیم‌ها و تست‌ها برای اینترنت ایران انجام شده است.
+رها برای مردم ایران ساخته شده — برای جایی که فیلترینگ سنگین است. موتورهایش ابزارهای عمومی عبور از فیلتر هستند که داخل یک برنامه‌ی ساده کنار هم قرار گرفته‌اند.
 
 رها رایگان است.
